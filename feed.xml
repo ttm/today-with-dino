@@ -12,6 +12,13 @@
       <itunes:email>renato.fabbri@gmail.com</itunes:email>
     </itunes:owner>
     <managingEditor>renato.fabbri@gmail.com (Renato Fabbri)</managingEditor>
+    <webMaster>renato.fabbri@gmail.com (Renato Fabbri)</webMaster>
+    <itunes:image href="https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg</url>
+      <title>Today with Dino</title>
+      <link>https://github.com/ttm/today-with-dino</link>
+    </image>
     <itunes:explicit>false</itunes:explicit>
     <item>
       <title>Sensory Stimulation: What It Is, What It Isn't</title>
