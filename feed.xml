@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Today with Dino</title>
+    <atom:link href="https://raw.githubusercontent.com/ttm/today-with-dino/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://muse.ai/podcasts/feed/904946569372922/5a1a34b2-79a5-4f54-9c6c-0a52ce42cfac</link>
+    <description>Short, clear episodes on sensory stimulation, open research infrastructure, and the ideas behind BioSynCare and SSTIM.</description>
+    <language>en</language>
+    <itunes:author>Renato Fabbri</itunes:author>
+    <itunes:owner>
+      <itunes:name>Renato Fabbri</itunes:name>
+      <itunes:email>renato.fabbri@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>renato.fabbri@gmail.com (Renato Fabbri)</managingEditor>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Sensory Stimulation: What It Is, What It Isn't</title>
+      <description>Sensory stimulation as deliberate, structured, describable input over time: stimulus, sensation, perception, and outcome — and what it is not.</description>
+      <pubDate>Sun, 20 Dec 2026 04:55:00 GMT</pubDate>
+      <guid isPermaLink="false">ep-f226feb1-592e-4fcb-aff8-1d24d1928405</guid>
+      <enclosure url="https://muse.ai/podcasts/media/904946569372922/5a1a34b2-79a5-4f54-9c6c-0a52ce42cfac/ep-f226feb1-592e-4fcb-aff8-1d24d1928405.mp3" length="10481252" type="audio/mpeg"/>
+      <itunes:author>Renato Fabbri</itunes:author>
+      <itunes:duration>653</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
