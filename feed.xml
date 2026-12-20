@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Today with Dino</title>
+    <title>BioSynCare &amp; SSTIM — Sensory Stimulation</title>
     <atom:link href="https://raw.githubusercontent.com/ttm/today-with-dino/main/feed.xml" rel="self" type="application/rss+xml"/>
     <link>https://muse.ai/podcasts/feed/904946569372922/5a1a34b2-79a5-4f54-9c6c-0a52ce42cfac</link>
-    <description>Today with Dino, by Renato Fabbri (founder of BioSynCare, co-chair of the W3C Sensory Stimulation Vocabulary Community Group, SSTIM). Short, clear episodes on sensory stimulation, open research infrastructure, and the ideas behind BioSynCare and SSTIM. Credits: BioSynCare and SSTIM.</description>
+    <description>BioSynCare &amp; SSTIM — Sensory Stimulation, by Renato Fabbri (founder of BioSynCare, co-chair of the W3C Sensory Stimulation Vocabulary Community Group, SSTIM). Short, clear episodes on sensory stimulation, open research infrastructure, and the ideas behind BioSynCare and SSTIM. Credits: BioSynCare and SSTIM.</description>
     <copyright>Renato Fabbri, BioSynCare and SSTIM</copyright>
     <itunes:subtitle>Sensory stimulation, BioSynCare and SSTIM</itunes:subtitle>
-    <itunes:summary>Today with Dino, by Renato Fabbri (founder of BioSynCare, co-chair of SSTIM, the W3C Sensory Stimulation Vocabulary Community Group). Sensory stimulation, open research infrastructure, BioSynCare and SSTIM.</itunes:summary>
+    <itunes:summary>BioSynCare &amp; SSTIM — Sensory Stimulation, by Renato Fabbri (founder of BioSynCare, co-chair of SSTIM, the W3C Sensory Stimulation Vocabulary Community Group). Sensory stimulation, open research infrastructure, BioSynCare and SSTIM.</itunes:summary>
     <itunes:keywords>sensory stimulation, SSTIM, BioSynCare, W3C, open science</itunes:keywords>
     <itunes:category text="Science"/>
     <itunes:category text="Technology"/>
@@ -22,7 +22,7 @@
     <itunes:image href="https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg"/>
     <image>
       <url>https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg</url>
-      <title>Today with Dino</title>
+      <title>BioSynCare &amp; SSTIM — Sensory Stimulation</title>
       <link>https://github.com/ttm/today-with-dino</link>
     </image>
     <itunes:explicit>false</itunes:explicit>
