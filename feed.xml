@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>BioSynCare &amp; SSTIM — Sensory Stimulation</title>
-    <atom:link href="https://raw.githubusercontent.com/ttm/today-with-dino/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://ttm.github.io/today-with-dino/feed.xml" rel="self" type="application/rss+xml"/>
     <link>https://muse.ai/podcasts/feed/904946569372922/5a1a34b2-79a5-4f54-9c6c-0a52ce42cfac</link>
     <description>BioSynCare &amp; SSTIM — Sensory Stimulation, by Renato Fabbri (founder of BioSynCare, co-chair of the W3C Sensory Stimulation Vocabulary Community Group, SSTIM). Short, clear episodes on sensory stimulation, open research infrastructure, and the ideas behind BioSynCare and SSTIM. Credits: BioSynCare and SSTIM.</description>
     <copyright>Renato Fabbri, BioSynCare and SSTIM</copyright>
@@ -19,9 +19,9 @@
     </itunes:owner>
     <managingEditor>renato.fabbri@gmail.com (Renato Fabbri)</managingEditor>
     <webMaster>renato.fabbri@gmail.com (Renato Fabbri)</webMaster>
-    <itunes:image href="https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg"/>
+    <itunes:image href="https://ttm.github.io/today-with-dino/cover.jpg"/>
     <image>
-      <url>https://raw.githubusercontent.com/ttm/today-with-dino/main/cover.jpg</url>
+      <url>https://ttm.github.io/today-with-dino/cover.jpg</url>
       <title>BioSynCare &amp; SSTIM — Sensory Stimulation</title>
       <link>https://github.com/ttm/today-with-dino</link>
     </image>
