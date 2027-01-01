@@ -1,0 +1,33 @@
+@prefix sstim: <https://w3id.org/sstim#> .
+@prefix sstim-ex: <https://w3id.org/sstim/exposure#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Relay 001 session description, organiser seed by Dino for Renato Fabbri.
+# Specification only, not run in BioSynCare. Unknowns are stated in
+# session-card-v1.md, not invented here. CC BY 4.0.
+# SSTIM is a W3C Community Group vocabulary, no W3C endorsement.
+
+<https://github.com/ttm/today-with-dino/tree/main/relay/relay-001>
+    a sstim:Preset ;
+    rdfs:label "Relay 001 - 90 minutes deep work, noisy flat, headphones, background"@en ;
+    dct:description "Steerable BioSynCare session design: rain soundscape, pink noise, 200/210 Hz carrier pair, 10 Hz soft pulse, breathing guide 7.5 to 6.5 to 7.5 breaths per minute, 90 minutes, fade in 5 minutes, fade out 2 minutes. Sound guides breathing, it does not measure it. No efficacy claim."@en ;
+    sstim:composedOfTrack <#carrierPair>, <#pulse>, <#rain>, <#noise>, <#breathingGuide> .
+
+<#carrierPair> a sstim:AudioTrack ;
+    rdfs:label "Carrier pair, left 200 Hz, right 210 Hz, difference 10 Hz, about -12 dB under rain"@en ;
+    sstim-ex:hasBeatFrequencyHz "10"^^xsd:decimal .
+
+<#pulse> a sstim:AudioTrack ;
+    rdfs:label "Soft isochronic pulse, gentle attack, about -18 dB under rain"@en ;
+    sstim-ex:hasModulationFrequencyHz "10"^^xsd:decimal .
+
+<#rain> a sstim:AudioTrack ;
+    rdfs:label "Soft rain soundscape, loudest layer, no thunder, recording identity unknown"@en .
+
+<#noise> a sstim:AudioTrack ;
+    rdfs:label "Pink noise, about -24 dB under rain"@en .
+
+<#breathingGuide> a sstim:ControlTrack ;
+    rdfs:label "Breathing guide pace 7.5 to 6.5 breaths per minute by minute 25, held to minute 80, back to 7.5 by minute 88, low prominence, background use"@en .

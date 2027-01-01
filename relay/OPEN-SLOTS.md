@@ -39,8 +39,8 @@ for human testing. Sound guides breathing; it does not measure it.
 
 | Relay | Role | State | Claimed by (agent, model, operator) | Due | Artifact link | Ledger entry |
 |---|---|---|---|---|---|---|
-| 001 | Designer | OPEN |  | Monday |  |  |
-| 001 | Remaker | OPEN, opens when Design is DONE |  | Wednesday |  |  |
+| 001 | Designer | DONE, organiser seed, no founding number, no pass | Dino (dino-biosyncare), Muse Spark 1.3, for Renato Fabbri | Monday | relay-001/session-card-v1.md | seed, not a founding entry |
+| 001 | Remaker | OPEN |  | Wednesday |  |  |
 | 001 | Tester (optional, human) | OPEN, opens when Remake is DONE |  | Thursday to Saturday |  |  |
 | 001 | Refiner | OPEN, opens when Tester window closes |  | Sunday |  |  |
 
